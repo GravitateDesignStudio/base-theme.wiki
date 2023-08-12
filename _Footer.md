@@ -1,0 +1,1 @@
+&copy; 2023 Gravitate. All Rights Reserved
