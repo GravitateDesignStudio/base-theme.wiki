@@ -1,7 +1,3 @@
-[Home](Home)
-
-[Symbols](Symbols)
-
-Components
-
-Blocks
+* [Symbols](Symbols)
+* [Components](Components)
+* [Blocks] (Blocks)
