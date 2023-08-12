@@ -1,3 +1,7 @@
-Home
+[Home](Home)
+
+[Symbols](Symbols)
+
+Components
+
 Blocks
-CSS
