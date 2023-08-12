@@ -1,3 +1,3 @@
 * [Symbols](Symbols)
 * [Components](Components)
-* [Blocks] (Blocks)
+* [Blocks](Blocks)
