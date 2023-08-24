@@ -1,3 +1,3 @@
 * [Columns](Columns)
-* [Media Content](Media Content)
+* [media-content](Media Content)
 * [Testimonial](Testimonial)
