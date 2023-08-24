@@ -1,9 +1,3 @@
-## Columns
-
-## Media w/ Content
-
-## Testimonial
-
-## Banners
-
-## CTA
+* [Columns](Columns)
+* [Media Content](Media Content)
+* [Testimonial](Testimonial)
