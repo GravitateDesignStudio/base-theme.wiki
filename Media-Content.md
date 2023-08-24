@@ -1,5 +1,3 @@
-# Media Content Block
-
 ## The Admin Screen
 
 ![Screenshot 2023-08-24 at 11 31 45 AM](https://github.com/GravitateDesignStudio/base-theme/assets/2762138/1fdb607e-6016-47a7-9fad-545bdb241349)
